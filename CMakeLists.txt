@@ -23,3 +23,4 @@ if(MSVC)
 endif()
 
 add_subdirectory ("Projects")
+add_subdirectory ("Attestation8")

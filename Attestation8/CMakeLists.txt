@@ -1,0 +1,5 @@
+add_subdirectory ("Calculation")
+add_subdirectory ("Allay")
+add_subdirectory ("Lines")
+add_subdirectory ("Structures")
+add_subdirectory ("TextFiles")
