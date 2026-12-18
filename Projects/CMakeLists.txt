@@ -1,0 +1,5 @@
+add_subdirectory ("CalculatePR5")
+add_subdirectory ("CMakeProject2")
+add_subdirectory ("LocalizationPR10")
+add_subdirectory ("IntegralPR10")
+add_subdirectory ("ChancePR10")

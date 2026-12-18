@@ -1,7 +1,7 @@
 ﻿// CMakeProject2.cpp: определяет точку входа для приложения.
 //
 
-#include "CMakeProject2.h"
+#include "app.h"
 
 using namespace std;
 
